@@ -9,7 +9,7 @@ eg. I'm trying to implement a function that responds to the query: Is there an A
 ******THEN****** the LLM responds correctly to the query.  
 
 2. Link the JIRA ticket in the GitHub pull request.
-3. Once you are done your implementation, write a long description of what you changed, including change background, screenshots, line numbers and file names. Someone from another team who's never seen our code should be able to understand what you've changed.
+3. **Once you are done your implementation**, write a long description of what you changed, including change background, screenshots, line numbers and file names. Someone from another team who's never seen our code should be able to understand what you've changed.
 4. Solve any merge conflicts, conferring with teammates when needed.
 5. Heavily dev test your code, using the queries you're trying to answer, as well as the regression queries below.
 6. When you are done testing, add the queries you've implemented to the list below so that they can be regressed properly by the other devs.
