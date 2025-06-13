@@ -1,10 +1,15 @@
 # LLM Testing Process
 ## Developer
-1. ******Before beginning your task******, write yourself some requirements in Gherkin, and put them in the corresponding JIRA ticket, so that the tester has some reference as to what you're specifically trying to accomplish.\n
-eg. I'm trying to implement a function that responds to the query: Is there an ADCP at Cambridge Bay?\n
-******GIVEN****** I am using the LLM\n
-******WHEN****** I ask the LLM 'Is there an ADCP at Cambridge Bay?'\n
-******THEN****** the LLM responds correctly to the query.\n
+1. ******Before beginning your task******, write yourself some requirements in Gherkin, and put them in the corresponding JIRA ticket, so that the tester has some reference as to what you're specifically trying to accomplish.
+
+eg. I'm trying to implement a function that responds to the query: Is there an ADCP at Cambridge Bay?
+
+******GIVEN****** I am using the LLM
+
+******WHEN****** I ask the LLM 'Is there an ADCP at Cambridge Bay?'
+
+******THEN****** the LLM responds correctly to the query.
+
 2. Link the JIRA ticket in the GitHub pull request.
 3. Once you are done your implementation, write a long description of what you changed, including change background, screenshots, line numbers and file names. Someone from another team who's never seen our code should be able to understand what you've changed.
 4. Solve any merge conflicts, conferring with teammates when needed.
