@@ -4,11 +4,9 @@
 
 eg. I'm trying to implement a function that responds to the query: Is there an ADCP at Cambridge Bay?
 
-******GIVEN****** I am using the LLM
-
-******WHEN****** I ask the LLM 'Is there an ADCP at Cambridge Bay?'
-
-******THEN****** the LLM responds correctly to the query.
+******GIVEN****** I am using the LLM  
+******WHEN****** I ask the LLM 'Is there an ADCP at Cambridge Bay?'  
+******THEN****** the LLM responds correctly to the query.  
 
 2. Link the JIRA ticket in the GitHub pull request.
 3. Once you are done your implementation, write a long description of what you changed, including change background, screenshots, line numbers and file names. Someone from another team who's never seen our code should be able to understand what you've changed.
