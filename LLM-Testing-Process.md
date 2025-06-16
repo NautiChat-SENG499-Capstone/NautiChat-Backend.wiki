@@ -19,5 +19,5 @@
 6. What is the time range of available oxygen data?
 7. Is there an ADCP on the Cambridge Bay observatory?
 8. As a biologist, can I use the observatory to find out about chlorophyll?
-9. What devices were deployed during the summer of 2016?
-10. How many instruments are currently collecting data on the Cambridge Bay coastal community observatory?
+9. (Not yet implemented) What devices were deployed during the summer of 2016?
+10. (Not yet implemented) How many instruments are currently collecting data on the Cambridge Bay coastal community observatory?
