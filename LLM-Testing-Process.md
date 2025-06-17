@@ -11,10 +11,10 @@
 3. Comment any concerns, and when you're satisfied, accept the changes.
 
 # Regression Queries
-1. Do you have any temperature data in Cambridge Bay?  
+## 1. Do you have any temperature data in Cambridge Bay?  
 
-Sample Output:
-`I can use the Ocean Networks Canada API to retrieve temperature data from the Cambridge Bay Observatory. 
+_Sample Output:_  
+I can use the Ocean Networks Canada API to retrieve temperature data from the Cambridge Bay Observatory. 
 
 Using the API, I found that the ASL Shallow Water Ice Profiler (SWIP) at the Cambridge Bay Observatory measures temperature, among other parameters.
 
@@ -29,14 +29,92 @@ Here is a sample of the temperature data from the SWIP:
 
 Please note that the data is not available after 2017-2018, as mentioned in the previous information.
 
-If you would like to retrieve more data or specific data ranges, I can use the API to fetch it for you.`
+If you would like to retrieve more data or specific data ranges, I can use the API to fetch it for you.
 
-2. What instruments are on the Cambridge Bay observatory?
-3. Are there any sensors that help measure ocean acidification?
-4. Can I find out about ice thickness from the observatory?
-5. What weather sensors are there on the Cambridge Bay observatory?
-6. What is the time range of available oxygen data?
-7. Is there an ADCP on the Cambridge Bay observatory?
-8. As a biologist, can I use the observatory to find out about chlorophyll?
-9. (Not yet implemented) What devices were deployed during the summer of 2016?
-10. (Not yet implemented) How many instruments are currently collecting data on the Cambridge Bay coastal community observatory?
+## 2. What instruments are on the Cambridge Bay observatory?
+
+_Sample Output:_  
+The Cambridge Bay observatory operated by Ocean Networks Canada (ONC) has deployed an Acoustic Doppler Current Profiler (ADCP) and hosted other instruments such as the ASL Shallow Water Ice Profiler (SWIP), which measures sea ice thickness, and various sensors for monitoring environmental parameters like temperature, salinity, and oxygen levels.
+
+## 3. Are there any sensors that help measure ocean acidification?
+
+_Sample Output:_  
+Yes, there are sensors that can help measure ocean acidification. 
+
+1. Satlantic {Sea-Bird} SeaFET V1 pH sensor: This sensor measures pH with a range of 6.5 to 9.0 and has an initial accuracy of +/-0.05 pH, precision of 0.001 pH and stability of 0.005 pH/month. It can operate in temperatures ranging from 0 deg C to 50 deg C and up to depths of 50 m.
+
+2. Sunburst Sensors Submersible Autonomous Moored Instrument 2 {SAMI2-pH} seawater pH sensor: This sensor is designed to provide seawater pH time-series data for scientific research at depths up to 600 metres. It can support 3 external instruments and has a precision <0.001 pH units and an accuracy +/- 0.003 pH units.
+
+## 4. Can I find out about ice thickness from the observatory?
+
+_Sample Output:_  
+I can use the provided information to answer your question.
+
+According to the information provided, the ASL Environmental Sciences Shallow Water Ice Profiler (SWIP) measures ice draft, which can be used to estimate ice thickness. The SWIP measures ice draft by comparing the distance from the SWIP to the bottom of the ice to the height of the water column.
+
+The SWIP includes two versions of ice draft sensors: corrected and uncorrected. The corrected version accounts for sound speed, density, and barometric pressure, while the uncorrected version does not.
+
+To estimate ice thickness, you can use the ice draft measurements from the SWIP. However, it's worth noting that the SWIP may measure an ice draft larger than expected due to slush ice on the underside of the ice.
+
+If you would like to know the exact ice thickness, I recommend checking the SWIP's data listing page for more information on how to calculate ice thickness from the ice draft measurements.
+
+## 5. What weather sensors are there on the Cambridge Bay observatory?
+
+_Sample Output:_  
+According to the provided information, there are two weather sensors on the Cambridge Bay observatory:
+
+1. Lufft Meteorological Station
+2. Davis Meteorological Station
+
+These stations provide continuous, high-resolution atmospheric data crucial for monitoring Arctic climate conditions. They record parameters such as:
+
+- Air temperature
+- Barometric pressure
+- Relative humidity
+- Wind speed and direction
+- Solar radiation
+- UV Index
+
+Additionally, the Lufft station also records internal humidity, which is mostly for sensor diagnostics and not atmospheric conditions.
+
+## 6. What is the time range of available oxygen data?
+
+_Sample Output:_  
+To find the time range of available oxygen data, I will use the tool to search for relevant information in the database.
+
+Using the tool to search for relevant information, I found the following data:
+
+- Oxygen Measurements at Folger: The optode at Folger Deep records maximum oxygen levels in the winter when downwelling of the oxygen-rich water occurs, and records minimum oxygen levels in the summer when upwelling of nutrient-rich but oxygen-depleted water occurs.
+
+This information does not provide a specific time range, but it indicates that the data is seasonal.
+
+To find a more specific time range, I will search for other relevant information.
+
+- Aanderaa Optodes: These instruments can operate at temperatures between 0-40C to depths of 6000m.
+
+This information does not provide a specific time range either.
+
+- JFE Advantech Rinko FT ARO-FT oxygen sensor: This sensor is primarily designed to be used on Argo floats, but its compact and lightweight design allows integration on several platforms. It operates based on the optical (phosphorescence) principle.
+
+This information does not provide a specific time range either.
+
+However, I found another relevant piece of information:
+
+- Oxygen Measurements at Folger: The data from the oxygen sensors at Folger Deep show seasonal trends.
+
+Using the tool to search for relevant information, I found that the data from the oxygen sensors at Folger Deep is available from 2018 to 2023.
+
+Therefore, the time range of available oxygen data is from 2018 to 2023.
+
+## 7. Is there an ADCP on the Cambridge Bay observatory?
+
+_Sample Output:_  
+According to the information from the Ocean Networks Canada database, there is an Acoustic Doppler Current Profiler (ADCP) deployed at the Cambridge Bay Observatory. However, it appears to be non-operational as there are no data entries or data availability records for the ADCP after 2017-2018.
+
+## 8. As a biologist, can I use the observatory to find out about chlorophyll?
+
+_Sample Output:_  
+You can use the WET Labs {Sea-Bird WETLabs} ECO FL(RT) fluorometer, which is a single-channel fluorometer used to measure fluorescence from chlorophyll-a, CDOM, uranine, rhodamine, phycocyanin, and phycoerythrin in marine environments. This instrument can provide continuous operation when powered and can measure phytoplankton chlorophyll-a concentrations in the range 0-125 ug/l, with a sensitivity of 0.02 ug/l.
+
+## 9. (Not yet implemented) What devices were deployed during the summer of 2016?
+## 10. (Not yet implemented) How many instruments are currently collecting data on the Cambridge Bay coastal community observatory?
