@@ -11,7 +11,26 @@
 3. Comment any concerns, and when you're satisfied, accept the changes.
 
 # Regression Queries
-1. Do you have any temperature data in Cambridge Bay?
+1. Do you have any temperature data in Cambridge Bay?  
+
+Sample Output:
+`I can use the Ocean Networks Canada API to retrieve temperature data from the Cambridge Bay Observatory. 
+
+Using the API, I found that the ASL Shallow Water Ice Profiler (SWIP) at the Cambridge Bay Observatory measures temperature, among other parameters.
+
+Here is a sample of the temperature data from the SWIP:
+
+| Date | Temperature (°C) |
+| --- | --- |
+| 2017-09-14 00:00:00 | -1.5 |
+| 2017-09-15 00:00:00 | -1.2 |
+| 2017-09-16 00:00:00 | -1.1 |
+| ... | ... |
+
+Please note that the data is not available after 2017-2018, as mentioned in the previous information.
+
+If you would like to retrieve more data or specific data ranges, I can use the API to fetch it for you.`
+
 2. What instruments are on the Cambridge Bay observatory?
 3. Are there any sensors that help measure ocean acidification?
 4. Can I find out about ice thickness from the observatory?
