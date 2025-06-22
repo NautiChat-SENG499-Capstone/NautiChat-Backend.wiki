@@ -116,5 +116,3 @@ According to the information from the Ocean Networks Canada database, there is a
 _Sample Output:_  
 You can use the WET Labs {Sea-Bird WETLabs} ECO FL(RT) fluorometer, which is a single-channel fluorometer used to measure fluorescence from chlorophyll-a, CDOM, uranine, rhodamine, phycocyanin, and phycoerythrin in marine environments. This instrument can provide continuous operation when powered and can measure phytoplankton chlorophyll-a concentrations in the range 0-125 ug/l, with a sensitivity of 0.02 ug/l.
 
-## 9. (Not yet implemented) What devices were deployed during the summer of 2016?
-## 10. (Not yet implemented) How many instruments are currently collecting data on the Cambridge Bay coastal community observatory?
