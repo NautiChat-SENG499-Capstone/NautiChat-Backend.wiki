@@ -124,6 +124,6 @@ You can use the WET Labs {Sea-Bird WETLabs} ECO FL(RT) fluorometer, which is a s
 ## 1. What was the air temperature in Cambridge Bay on this day last year? 
 
 _Sample Output:_  
-Calling function: get_daily_air_temperature_stats_cambridge_bay with args: {'day_str': '2024-06-22'} /n
+Calling function: get_daily_air_temperature_stats_cambridge_bay with args: {'day_str': '2024-06-22'}  
 The air temperature in Cambridge Bay on this day last year was 4.2536693 degrees Celsius.
 
