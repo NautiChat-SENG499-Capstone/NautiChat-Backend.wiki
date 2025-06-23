@@ -142,39 +142,3 @@ Here is an example of 24 hours of oxygen data:
 | 2024-07-31T23:59:59.999Z | 11.453682250449827 |
 
 Note: The data is in the format of time (in UTC) and oxygen concentration (in ml/l). The time interval is approximately 1 second.
-
-Here is a Python code snippet to extract the oxygen data for the last 24 hours:
-
-```python
-import requests
-import json
-
-# Set the API endpoint and parameters
-url = "https://data.oceannetworks.ca/api/scalardata"
-params = {
-    "locationCode": "CBYIP",
-    "deviceCategoryCode": "OXYSENSOR",
-    "propertyCode": "oxygen",
-    "dateFrom": "2024-07-31T00:00:00.000Z",
-    "dateTo": "2024-08-01T00:00:00.000Z",
-    "rowLimit": 250,
-    "token": "your_api_token"
-}
-
-# Send the request and get the response
-response = requests.get(url, params=params)
-
-# Parse the response as JSON
-data = json.loads(response.text)
-
-# Extract the oxygen data
-oxygen_data = data["sensorData"][0]["data"]["values"]
-
-# Print the oxygen data
-for i, value in enumerate(oxygen_data):
-    print(f"Time: {data['sensorData'][0]['data']['sampleTimes'][i]}, Oxygen Concentration: {value} ml/l")
-```
-
-Note: You need to replace "your_api_token" with your actual API token.
-
-Also, the above code snippet assumes that the API returns the data in the format of time (in UTC) and oxygen concentration (in ml/l). If the API returns the data in a different format, you may need to modify the code accordingly. 
