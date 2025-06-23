@@ -121,7 +121,7 @@ You can use the WET Labs {Sea-Bird WETLabs} ECO FL(RT) fluorometer, which is a s
 
 ## Sprint 2
 
-### 1. What was the air temperature in Cambridge Bay on this day last year? 
+### 1. What was the temperature in Cambridge Bay on this day last year? 
 
 _Sample Output:_  
 Calling function: get_daily_air_temperature_stats_cambridge_bay with args: {'day_str': '2024-06-22'}  
@@ -141,4 +141,36 @@ Here is an example of 24 hours of oxygen data:
 | ... | ... |
 | 2024-07-31T23:59:59.999Z | 11.453682250449827 |
 
-Note: The data is in the format of time (in UTC) and oxygen concentration (in ml/l). The time interval is approximately 1 second.
+Note: The data is in the format of time (in UTC) and oxygen concentration (in ml/l). The time interval is approximately 1 second. 
+
+### 3. I’m interested in data on ship noise for July 31, 2024
+
+_Sample Output:_
+
+### 4. Get me the acoustic data for the last day in July of 2024
+
+_Sample Output:_
+
+### 5. Can I see the noise data for July 31, 2024 as a spectrogram?
+
+_Sample Output:_
+
+### 6. How windy was it at noon on March 1 in Cambridge Bay?
+
+_Sample Output:_
+
+### 7. I’m doing a school project on Arctic fish. Does the platform have any underwater imagery and could I see an example?
+
+_Sample Output:_
+
+### 8. How thick was the ice in February this year?
+
+_Sample Output:_
+
+### 9. I would like a plot which shows the water depth so I can get an idea of tides in the Arctic for July 2023
+
+_Sample Output:_
+
+### 10. Can you show me a recent video from the shore camera?
+
+_Sample Output:_
