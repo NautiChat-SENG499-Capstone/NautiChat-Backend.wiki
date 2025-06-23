@@ -11,7 +11,10 @@
 3. Comment any concerns, and when you're satisfied, accept the changes.
 
 # Regression Queries
-## 1. Do you have any temperature data in Cambridge Bay?  
+
+## Sprint 1
+
+### 1. Do you have any temperature data in Cambridge Bay?  
 
 _Sample Output:_  
 I can use the Ocean Networks Canada API to retrieve temperature data from the Cambridge Bay Observatory. 
@@ -31,12 +34,12 @@ Please note that the data is not available after 2017-2018, as mentioned in the 
 
 If you would like to retrieve more data or specific data ranges, I can use the API to fetch it for you.
 
-## 2. What instruments are on the Cambridge Bay observatory?
+### 2. What instruments are on the Cambridge Bay observatory?
 
 _Sample Output:_  
 The Cambridge Bay observatory operated by Ocean Networks Canada (ONC) has deployed an Acoustic Doppler Current Profiler (ADCP) and hosted other instruments such as the ASL Shallow Water Ice Profiler (SWIP), which measures sea ice thickness, and various sensors for monitoring environmental parameters like temperature, salinity, and oxygen levels.
 
-## 3. Are there any sensors that help measure ocean acidification?
+### 3. Are there any sensors that help measure ocean acidification?
 
 _Sample Output:_  
 Yes, there are sensors that can help measure ocean acidification. 
@@ -45,7 +48,7 @@ Yes, there are sensors that can help measure ocean acidification.
 
 2. Sunburst Sensors Submersible Autonomous Moored Instrument 2 {SAMI2-pH} seawater pH sensor: This sensor is designed to provide seawater pH time-series data for scientific research at depths up to 600 metres. It can support 3 external instruments and has a precision <0.001 pH units and an accuracy +/- 0.003 pH units.
 
-## 4. Can I find out about ice thickness from the observatory?
+### 4. Can I find out about ice thickness from the observatory?
 
 _Sample Output:_  
 I can use the provided information to answer your question.
@@ -58,7 +61,7 @@ To estimate ice thickness, you can use the ice draft measurements from the SWIP.
 
 If you would like to know the exact ice thickness, I recommend checking the SWIP's data listing page for more information on how to calculate ice thickness from the ice draft measurements.
 
-## 5. What weather sensors are there on the Cambridge Bay observatory?
+### 5. What weather sensors are there on the Cambridge Bay observatory?
 
 _Sample Output:_  
 According to the provided information, there are two weather sensors on the Cambridge Bay observatory:
@@ -77,7 +80,7 @@ These stations provide continuous, high-resolution atmospheric data crucial for 
 
 Additionally, the Lufft station also records internal humidity, which is mostly for sensor diagnostics and not atmospheric conditions.
 
-## 6. What is the time range of available oxygen data?
+### 6. What is the time range of available oxygen data?
 
 _Sample Output:_  
 To find the time range of available oxygen data, I will use the tool to search for relevant information in the database.
@@ -106,13 +109,21 @@ Using the tool to search for relevant information, I found that the data from th
 
 Therefore, the time range of available oxygen data is from 2018 to 2023.
 
-## 7. Is there an ADCP on the Cambridge Bay observatory?
+### 7. Is there an ADCP on the Cambridge Bay observatory?
 
 _Sample Output:_  
 According to the information from the Ocean Networks Canada database, there is an Acoustic Doppler Current Profiler (ADCP) deployed at the Cambridge Bay Observatory. However, it appears to be non-operational as there are no data entries or data availability records for the ADCP after 2017-2018.
 
-## 8. As a biologist, can I use the observatory to find out about chlorophyll?
+### 8. As a biologist, can I use the observatory to find out about chlorophyll?
 
 _Sample Output:_  
 You can use the WET Labs {Sea-Bird WETLabs} ECO FL(RT) fluorometer, which is a single-channel fluorometer used to measure fluorescence from chlorophyll-a, CDOM, uranine, rhodamine, phycocyanin, and phycoerythrin in marine environments. This instrument can provide continuous operation when powered and can measure phytoplankton chlorophyll-a concentrations in the range 0-125 ug/l, with a sensitivity of 0.02 ug/l.
+
+## Sprint 2
+
+## 1. What was the air temperature in Cambridge Bay on this day last year? 
+
+_Sample Output:_  
+Calling function: get_daily_air_temperature_stats_cambridge_bay with args: {'day_str': '2024-06-22'}
+The air temperature in Cambridge Bay on this day last year was 4.2536693 degrees Celsius.
 
