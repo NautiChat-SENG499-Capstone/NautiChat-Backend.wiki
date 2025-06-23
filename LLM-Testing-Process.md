@@ -157,7 +157,7 @@ _Sample Output:_
 
 ### 6. How windy was it at noon on March 1 in Cambridge Bay?
 
-_Sample Output:_
+_Sample Output:_  
 Looking at the data, we can see that the wind speed is measured every 15 minutes. We can try to find the wind speed data for around 12:00 PM by looking for the data point with the closest time to 12:00 PM.
 
 After searching through the data, I found the wind speed data for March 1 at 12:00 PM to be approximately 3.977098466 m/s.
