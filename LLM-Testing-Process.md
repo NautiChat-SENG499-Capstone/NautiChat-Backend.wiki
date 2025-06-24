@@ -124,13 +124,11 @@ You can use the WET Labs {Sea-Bird WETLabs} ECO FL(RT) fluorometer, which is a s
 ### 1. What was the temperature in Cambridge Bay on this day last year? 
 
 _Sample Output:_  
-Calling function: get_daily_air_temperature_stats_cambridge_bay with args: {'day_str': '2024-06-22'}  
 The air temperature in Cambridge Bay on this day last year was 4.2536693 degrees Celsius.
 
 ### 2. Can you give me an example of 24 hours of oxygen data?
 
 _Sample Output:_  
-Calling function: get_oxygen_data_24h with args: {'day_str': '2024-07-31'}
 Here is an example of 24 hours of oxygen data:
 
 | Time | Oxygen Concentration (ml/l) |
