@@ -168,7 +168,7 @@ _Sample Output:_
 
 ### 8. How thick was the ice in February this year?
 
-_Sample Output:_
+_Sample Output:_  
 After searching the NSIDC website, I found that the data for 2025 is not yet available. However, I can use the NSIDC tool to retrieve the data for the previous year or use other tools to find the data for 2025.
 
 Let me try to use the NSIDC tool to retrieve the data for 2024.
