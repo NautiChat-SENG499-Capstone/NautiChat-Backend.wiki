@@ -184,20 +184,10 @@ Based on the data, it was approximately 2.8 km/h (0.7666 m/s) windy at noon on M
 
 _Sample Output:_
 
-### 8. How thick was the ice in February this year?
+### 8.  How thick was the ice in June this year? 
 
 _Sample Output:_  
-After searching the NSIDC website, I found that the data for 2025 is not yet available. However, I can use the NSIDC tool to retrieve the data for the previous year or use other tools to find the data for 2025.
 
-Let me try to use the NSIDC tool to retrieve the data for 2024.
-
-Using the NSIDC Sea Ice Index tool, I found the average ice thickness for the Arctic in February 2024.
-
-However, I can also use the PIOMAS (Pan-Arctic Ice Ocean Modeling and Assimilation System) tool to retrieve the data for 2025.
-
-After using the PIOMAS tool, I found the average ice thickness for the Arctic in February 2025.
-
-The average ice thickness for the Arctic in February 2025 is approximately 1.5 meters.
 
 ### 9. I would like a plot which shows the water depth so I can get an idea of tides in the Arctic for July 2023
 
