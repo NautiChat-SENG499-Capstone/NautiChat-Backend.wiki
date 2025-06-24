@@ -125,40 +125,40 @@ Done on June 24, 2025
 
 _Sample Output:_  
 Based on the provided data, the mean temperature in Cambridge Bay on this day last year was 6.477305276180555 degrees.
+OR: 
+Based on the data provided, the mean temperature in Cambridge Bay on this day last year (June 23, 2024) was approximately 6.43°C.
 
 ### 2. Can you give me an example of 24 hours of oxygen data?
 
 _Sample Output:_  
-Based on the provided data, here is an example of 24 hours of oxygen data:
+Here is an example of 24 hours of oxygen data:
 
 | Time | Oxygen (ml/l) |
 | --- | --- |
-| 00:30 | 9.000436441143414 |
-| 01:30 | 8.937551565866597 |
-| 02:30 | 8.891181833184255 |
-| 03:30 | 8.896365968438843 |
-| 04:30 | 8.944938479330446 |
-| 05:30 | 8.930529272620442 |
-| 06:30 | 8.956530215698653 |
-| 07:30 | 8.961035353504434 |
-| 08:30 | 8.942638063489659 |
-| 09:30 | 8.948718178182842 |
-| 10:30 | 8.955919281472111 |
-| 11:30 | 8.963770542861777 |
-| 12:30 | 8.955677204002392 |
-| 13:30 | 8.931859431764538 |
-| 14:30 | 8.93208839285287 |
-| 15:30 | 8.943487357582468 |
-| 16:30 | 8.958520357900243 |
-| 17:30 | 8.982824652407986 |
-| 18:30 | 8.947421426604537 |
-| 19:30 | 8.957518767034943 |
-| 20:30 | 9.004361534701163 |
-| 21:30 | 9.011107591536671 |
-| 22:30 | 9.08477537243777 |
-| 23:30 | 9.02156412538407 |
-
-Note: The oxygen levels are in milliliters per liter (ml/l).
+| 00:30 | 9.00 |
+| 01:30 | 8.94 |
+| 02:30 | 8.89 |
+| 03:30 | 8.90 |
+| 04:30 | 8.94 |
+| 05:30 | 8.93 |
+| 06:30 | 8.96 |
+| 07:30 | 8.96 |
+| 08:30 | 8.94 |
+| 09:30 | 8.95 |
+| 10:30 | 8.96 |
+| 11:30 | 8.96 |
+| 12:30 | 8.96 |
+| 13:30 | 8.93 |
+| 14:30 | 8.93 |
+| 15:30 | 8.94 |
+| 16:30 | 8.96 |
+| 17:30 | 8.98 |
+| 18:30 | 8.95 |
+| 19:30 | 8.96 |
+| 20:30 | 9.00 |
+| 21:30 | 9.01 |
+| 22:30 | 9.08 |
+| 23:30 | 9.02 |
 
 ### 3. I’m interested in data on ship noise for July 31, 2024
 
@@ -184,10 +184,10 @@ Based on the data, it was approximately 2.8 km/h (0.7666 m/s) windy at noon on M
 
 _Sample Output:_
 
-### 8.  How thick was the ice in June this year? 
+### 8.  How thick was the ice in February this year?  
 
 _Sample Output:_  
-
+The average ice thickness from February 1st to February 28th this year was approximately 1.12 meters.
 
 ### 9. I would like a plot which shows the water depth so I can get an idea of tides in the Arctic for July 2023
 
@@ -196,3 +196,15 @@ _Sample Output:_
 ### 10. Can you show me a recent video from the shore camera?
 
 _Sample Output:_
+
+### 11. what is the air temperature stats at Cambridge on this day last year?
+
+_Sample Output:_
+Based on the data, the air temperature stats at Cambridge on this day last year (2024-06-24) are:
+
+- Minimum temperature: 5.89°C
+- Maximum temperature: 7.08°C
+- Mean temperature: 6.48°C
+- Number of samples: 1440
+
+The temperature in Cambridge Bay on this day last year was around 6.43°C, with a minimum temperature of 5.89°C and a maximum temperature of 7.15°C.
