@@ -120,26 +120,45 @@ _Sample Output:_
 You can use the WET Labs {Sea-Bird WETLabs} ECO FL(RT) fluorometer, which is a single-channel fluorometer used to measure fluorescence from chlorophyll-a, CDOM, uranine, rhodamine, phycocyanin, and phycoerythrin in marine environments. This instrument can provide continuous operation when powered and can measure phytoplankton chlorophyll-a concentrations in the range 0-125 ug/l, with a sensitivity of 0.02 ug/l.
 
 ## Sprint 2
-
+Done on June 24, 2025
 ### 1. What was the temperature in Cambridge Bay on this day last year? 
 
 _Sample Output:_  
-The air temperature in Cambridge Bay on this day last year was 4.2536693 degrees Celsius.
+Based on the provided data, the mean temperature in Cambridge Bay on this day last year was 6.477305276180555 degrees.
 
 ### 2. Can you give me an example of 24 hours of oxygen data?
 
 _Sample Output:_  
-Here is an example of 24 hours of oxygen data:
+Based on the provided data, here is an example of 24 hours of oxygen data:
 
-| Time | Oxygen Concentration (ml/l) |
+| Time | Oxygen (ml/l) |
 | --- | --- |
-| 2024-07-31T00:00:00.232Z | 9.447119222035468 |
-| 2024-07-31T00:00:01.259Z | 9.445812975456617 |
-| 2024-07-31T00:00:02.284Z | 9.444386458987742 |
-| ... | ... |
-| 2024-07-31T23:59:59.999Z | 11.453682250449827 |
+| 00:30 | 9.000436441143414 |
+| 01:30 | 8.937551565866597 |
+| 02:30 | 8.891181833184255 |
+| 03:30 | 8.896365968438843 |
+| 04:30 | 8.944938479330446 |
+| 05:30 | 8.930529272620442 |
+| 06:30 | 8.956530215698653 |
+| 07:30 | 8.961035353504434 |
+| 08:30 | 8.942638063489659 |
+| 09:30 | 8.948718178182842 |
+| 10:30 | 8.955919281472111 |
+| 11:30 | 8.963770542861777 |
+| 12:30 | 8.955677204002392 |
+| 13:30 | 8.931859431764538 |
+| 14:30 | 8.93208839285287 |
+| 15:30 | 8.943487357582468 |
+| 16:30 | 8.958520357900243 |
+| 17:30 | 8.982824652407986 |
+| 18:30 | 8.947421426604537 |
+| 19:30 | 8.957518767034943 |
+| 20:30 | 9.004361534701163 |
+| 21:30 | 9.011107591536671 |
+| 22:30 | 9.08477537243777 |
+| 23:30 | 9.02156412538407 |
 
-Note: The data is in the format of time (in UTC) and oxygen concentration (in ml/l). The time interval is approximately 1 second. 
+Note: The oxygen levels are in milliliters per liter (ml/l).
 
 ### 3. I’m interested in data on ship noise for July 31, 2024
 
