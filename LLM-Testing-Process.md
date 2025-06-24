@@ -175,9 +175,10 @@ _Sample Output:_
 ### 6. How windy was it at noon on March 1 in Cambridge Bay?
 
 _Sample Output:_  
-Looking at the data, we can see that the wind speed is measured every 15 minutes. We can try to find the wind speed data for around 12:00 PM by looking for the data point with the closest time to 12:00 PM.
+Based on the provided data, the wind speed at noon on March 1 in Cambridge Bay was approximately 0.77 m/s.
 
-After searching through the data, I found the wind speed data for March 1 at 12:00 PM to be approximately 3.977098466 m/s.
+__other same output:__
+Based on the data, it was approximately 2.8 km/h (0.7666 m/s) windy at noon on March 1 in Cambridge Bay.
 
 ### 7. I’m doing a school project on Arctic fish. Does the platform have any underwater imagery and could I see an example?
 
