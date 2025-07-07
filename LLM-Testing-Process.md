@@ -124,10 +124,10 @@ Done on June 24, 2025
 ### 9. What was the temperature in Cambridge Bay on this day last year? 
 
 _Sample Output:_  
-Based on the provided data, the mean temperature in Cambridge Bay on this day last year was 6.477305276180555 degrees.
-OR: 
-Based on the data provided, the mean temperature in Cambridge Bay on this day last year (June 23, 2024) was approximately 6.43°C.
-OR:
+Based on the provided data, the mean temperature in Cambridge Bay on this day last year was 6.477305276180555 degrees.  
+OR:  
+Based on the data provided, the mean temperature in Cambridge Bay on this day last year (June 23, 2024) was approximately 6.43°C.  
+OR:  
 Based on the data, the air temperature stats at Cambridge on this day last year (2024-06-24) are:
 
 - Minimum temperature: 5.89°C
