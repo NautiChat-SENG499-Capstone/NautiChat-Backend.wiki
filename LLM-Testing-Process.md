@@ -121,7 +121,7 @@ You can use the WET Labs {Sea-Bird WETLabs} ECO FL(RT) fluorometer, which is a s
 
 ## Sprint 2
 Done on June 24, 2025
-### 9. What was the temperature in Cambridge Bay on this day last year? 
+### 1. What was the temperature in Cambridge Bay on this day last year? 
 
 _Sample Output:_  
 Based on the provided data, the mean temperature in Cambridge Bay on this day last year was 6.477305276180555 degrees.  
@@ -137,7 +137,7 @@ Based on the data, the air temperature stats at Cambridge on this day last year 
 
 The temperature in Cambridge Bay on this day last year was around 6.43°C, with a minimum temperature of 5.89°C and a maximum temperature of 7.15°C.
 
-### 10. Can you give me an example of 24 hours of oxygen data?
+### 2. Can you give me an example of 24 hours of oxygen data?
 
 _Sample Output:_  
 Here is an example of 24 hours of oxygen data:
@@ -169,19 +169,7 @@ Here is an example of 24 hours of oxygen data:
 | 22:30 | 9.08 |
 | 23:30 | 9.02 |
 
-### 11. I’m interested in data on ship noise for July 31, 2024
-
-_Sample Output:_
-
-### 12. Get me the acoustic data for the last day in July of 2024
-
-_Sample Output:_
-
-### 13. Can I see the noise data for July 31, 2024 as a spectrogram?
-
-_Sample Output:_
-
-### 14. How windy was it at noon on March 1 in Cambridge Bay?
+### 3. How windy was it at noon on March 1 in Cambridge Bay?
 
 _Sample Output:_  
 Based on the provided data, the wind speed at noon on March 1 in Cambridge Bay was approximately 0.77 m/s.
@@ -189,20 +177,10 @@ Based on the provided data, the wind speed at noon on March 1 in Cambridge Bay w
 __other same output:__
 Based on the data, it was approximately 2.8 km/h (0.7666 m/s) windy at noon on March 1 in Cambridge Bay.
 
-### 15. I’m doing a school project on Arctic fish. Does the platform have any underwater imagery and could I see an example?
 
-_Sample Output:_
-
-### 16.  How thick was the ice in February this year?  
+### 4.  How thick was the ice in February this year?  
 
 _Sample Output:_  
 The average ice thickness from February 1st to February 28th this year was approximately 1.12 meters.
 
-### 17. I would like a plot which shows the water depth so I can get an idea of tides in the Arctic for July 2023
-
-_Sample Output:_
-
-### 18. Can you show me a recent video from the shore camera?
-
-_Sample Output:_
 
