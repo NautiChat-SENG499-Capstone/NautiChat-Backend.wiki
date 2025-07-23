@@ -183,4 +183,45 @@ Based on the data, it was approximately 2.8 km/h (0.7666 m/s) windy at noon on M
 _Sample Output:_  
 The average ice thickness from February 1st to February 28th this year was approximately 1.12 meters.
 
+## Scalar Data Request
 
+### 1. i want to request scalar depth data from the NAV device at CBYDS from august 18th 2015 to august 19th 2015
+
+You want to request scalar depth data from the Navigation (NAV) device located at Cambridge Bay (CBYDS) for the time period of August 18th, 2015, to August 19th, 2015.
+
+Here is the data you requested:
+
+| Time                      | Depth (m) |
+|---------------------------|------------|
+| 2015-08-19 20:25:33       | -0.3962448 |
+| 2015-08-19 20:54:00       | 2.532919   |
+
+Minimum/Maximum/Average data for the requested time period:
+
+| Measurement               | Time                      | Depth (m) |
+|---------------------------|---------------------------|------------|
+|    Minimum                | 2015-08-19 20:25:33      | -0.3962448|
+|    Maximum                | 2015-08-19 20:54:00      | 2.532919  |
+|    Average                |                           | 1.333938  |
+
+Please note that the data is provided in meters (m) and the time is in the format `YYYY-MM-DD HH:MM:SS`.
+
+
+### 2. i want to request scalar depth data from the NAV device at CBYDS from august 1st 2015 to august 2nd 2015
+
+Device was not deployed during the requested period. Here are the periods that NAV at CBYDS has been deployed:
+Begin: August 14, 2015 at 12:00AM, End: September 1, 2015 at 12:00AM
+
+
+### 3. i want to request scalar depth data from the NAV device at CBYDS from august 15th 2015 to august 16th 2015
+
+There is no scalar data at NAV at Cambridge Bay with location code: CBYDS from August 15, 2015 at 12:00AM to August 16, 2015 at 11:59PM.
+
+
+### 4. i want scalar data
+
+Hey! It looks like you are requesting scalar data! I don't have any parameters so far. I still need you to please provide the following missing parameters so I can complete the scalar data request: deviceCategoryCode, dateFrom, dateTo, locationCode, propertyCode. Thank you!
+
+### 5. i want scalar FLUOROMETER data
+
+Hey! It looks like you are requesting scalar data! So far I have the following parameters: deviceCategoryCode. However, I still need you to please provide the following missing parameters so I can complete the scalar data request: dateFrom, dateTo, locationCode, propertyCode. Thank you!
