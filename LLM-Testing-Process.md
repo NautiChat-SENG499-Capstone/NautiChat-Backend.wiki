@@ -17,22 +17,19 @@
 ### 1. Do you have any temperature data in Cambridge Bay?  
 
 _Sample Output:_  
-I can use the Ocean Networks Canada API to retrieve temperature data from the Cambridge Bay Observatory. 
+You're asking if we have any temperature data available for Cambridge Bay.
 
-Using the API, I found that the ASL Shallow Water Ice Profiler (SWIP) at the Cambridge Bay Observatory measures temperature, among other parameters.
+We do have temperature data for Cambridge Bay. Here's a summary of the air temperature statistics for Cambridge Bay on the day of 2025-07-22:
 
-Here is a sample of the temperature data from the SWIP:
+| Measurement               | Time                      | Temperature (°C) |
+|---------------------------|---------------------------|----------------------------|
+|    Minimum                |    2025-07-22 00:00:00    | 5.84                      |
+|    Maximum                |    2025-07-22 23:59:59    | 7.55                      |
+|    Average                |                           | 6.78                      |
 
-| Date | Temperature (°C) |
-| --- | --- |
-| 2017-09-14 00:00:00 | -1.5 |
-| 2017-09-15 00:00:00 | -1.2 |
-| 2017-09-16 00:00:00 | -1.1 |
-| ... | ... |
+This data represents the air temperature recorded at Cambridge Bay on July 22, 2025. The minimum temperature was 5.84°C, the maximum temperature was 7.55°C, and the average temperature was 6.78°C.
 
-Please note that the data is not available after 2017-2018, as mentioned in the previous information.
-
-If you would like to retrieve more data or specific data ranges, I can use the API to fetch it for you.
+Is there anything else I can help you with?
 
 ### 2. What instruments are on the Cambridge Bay observatory?
 
