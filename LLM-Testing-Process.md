@@ -34,7 +34,21 @@ Is there anything else I can help you with?
 ### 2. What instruments are on the Cambridge Bay observatory?
 
 _Sample Output:_  
-The Cambridge Bay observatory operated by Ocean Networks Canada (ONC) has deployed an Acoustic Doppler Current Profiler (ADCP) and hosted other instruments such as the ASL Shallow Water Ice Profiler (SWIP), which measures sea ice thickness, and various sensors for monitoring environmental parameters like temperature, salinity, and oxygen levels.
+You're asking about the instruments on the Cambridge Bay observatory. The Cambridge Bay observatory has several instruments, including:
+
+1. CTD (Conductivity, Temperature, and Depth) sensor
+2. Oxygen sensor
+3. Fluorometer
+4. Turbidity sensor
+5. Hydrophone
+6. Underwater camera
+7. Ice profiler
+8. Weather station (including air temperature, wind chill temperature, humidity, global radiation, wind speed, wind direction, air pressure, and air density)       
+9. AIS (Automatic Identification System) receiver
+10. Lufft and Davis weather sites (tracking weather data)
+11. Acoustic Doppler Current Profiler (ADCP)
+12. Sediment traps
+13. Secchi disk
 
 ### 3. Are there any sensors that help measure ocean acidification?
 
